@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Background -->
+  <rect width="32" height="32" fill="#1E3A8A" rx="4"/>
+  
+  <!-- House structure -->
+  <rect x="6" y="16" width="20" height="12" fill="#F8FAFC" rx="1"/>
+  
+  <!-- Roof -->
+  <path d="M4 16 L16 6 L28 16 Z" fill="#38BDF8"/>
+  
+  <!-- Door -->
+  <rect x="13" y="22" width="6" height="6" fill="#1E3A8A" rx="1"/>
+  
+  <!-- Windows -->
+  <rect x="8" y="18" width="3" height="3" fill="#38BDF8" rx="0.5"/>
+  <rect x="21" y="18" width="3" height="3" fill="#38BDF8" rx="0.5"/>
+  
+  <!-- Key icon -->
+  <circle cx="24" cy="8" r="2" fill="#F8FAFC"/>
+  <path d="M24 10v2" stroke="#F8FAFC" stroke-width="1"/>
+  <path d="M22 12h4" stroke="#F8FAFC" stroke-width="1"/>
+</svg>
