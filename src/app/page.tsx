@@ -20,6 +20,7 @@ import {
 import Image from 'next/image';
 import Link from 'next/link';
 import StructuredData from './components/StructuredData';
+import Footer from './components/Footer';
 
 export default function RealtorLanding() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
@@ -819,56 +820,7 @@ export default function RealtorLanding() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-slate-800 text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div>
-              <div className="flex items-center space-x-2 mb-4">
-                <HomeIcon className="h-8 w-8 text-blue-400" />
-                <span className="text-xl font-bold">Canadian Realtor</span>
-              </div>
-              <p className="text-slate-300 mb-4">
-                Your trusted partner in finding the perfect home across Canada.
-              </p>
-              <div className="flex space-x-4">
-                <a href="#" className="text-slate-400 hover:text-white transition-colors">
-                  <Linkedin className="h-6 w-6" />
-                </a>
-                <a href="#" className="text-slate-400 hover:text-white transition-colors">
-                  <Instagram className="h-6 w-6" />
-                </a>
-                <a href="#" className="text-slate-400 hover:text-white transition-colors">
-                  <Facebook className="h-6 w-6" />
-                </a>
-              </div>
-            </div>
-
-            <div>
-              <h3 className="text-lg font-semibold mb-4">Contact Info</h3>
-              <div className="space-y-2 text-slate-300">
-                <p>+1 (555) 123-4567</p>
-                <p>info@canadianrealtor.ca</p>
-                <p>123 Main Street, Toronto, ON M5H 2N2</p>
-              </div>
-            </div>
-
-            <div>
-              <h3 className="text-lg font-semibold mb-4">Services</h3>
-              <div className="space-y-2 text-slate-300">
-                <p>Home Buying</p>
-                <p>Home Selling</p>
-                <p>Market Analysis</p>
-                <p>Investment Properties</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="border-t border-slate-700 mt-8 pt-8 text-center text-slate-400">
-            <p>&copy; 2024 Canadian Realtor. All rights reserved.</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
 
       {/* Contact Modal */}
       {isContactModalOpen && (

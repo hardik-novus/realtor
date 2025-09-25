@@ -23,10 +23,16 @@ import {
   Shield,
   TreePine,
   Waves,
-  Mountain
+  Mountain,
+  Linkedin,
+  Instagram,
+  Facebook,
+  ArrowRight,
+  CheckCircle
 } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
+import Footer from '../../components/Footer';
 
 export default function PropertyDetails() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
@@ -98,20 +104,34 @@ export default function PropertyDetails() {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Navigation */}
-      <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-md z-50 border-b border-gray-200">
+      <nav className="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <Link href="/" className="flex items-center space-x-2">
               <HomeIcon className="h-8 w-8 text-blue-600" />
-              <span className="text-xl font-bold text-gray-800">Dwello</span>
+              <span className="text-xl font-bold text-slate-800">Canadian Realtor</span>
             </Link>
+            <div className="hidden md:flex space-x-8">
+              <Link href="/" className="text-slate-600 hover:text-blue-600 transition-colors">
+                Home
+              </Link>
+              <Link href="/#properties" className="text-slate-600 hover:text-blue-600 transition-colors">
+                Properties
+              </Link>
+              <Link href="/#about" className="text-slate-600 hover:text-blue-600 transition-colors">
+                About
+              </Link>
+              <Link href="/#contact" className="text-slate-600 hover:text-blue-600 transition-colors">
+                Contact
+              </Link>
+            </div>
             <div className="flex items-center space-x-4">
-              <button className="text-gray-600 hover:text-blue-600 transition-colors">
+              <button className="text-slate-600 hover:text-blue-600 transition-colors">
                 <Share2 className="h-5 w-5" />
               </button>
               <button 
                 onClick={() => setIsFavorited(!isFavorited)}
-                className={`transition-colors ${isFavorited ? 'text-red-500' : 'text-gray-600 hover:text-red-500'}`}
+                className={`transition-colors ${isFavorited ? 'text-red-500' : 'text-slate-600 hover:text-red-500'}`}
               >
                 <Heart className={`h-5 w-5 ${isFavorited ? 'fill-current' : ''}`} />
               </button>
@@ -419,6 +439,8 @@ export default function PropertyDetails() {
           </div>
         </div>
       </div>
+
+      <Footer />
     </div>
   );
 }
