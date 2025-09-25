@@ -67,13 +67,16 @@ export default function PropertyDetails() {
       'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&h=600&fit=crop'
     ],
     agent: {
-      name: 'Sarah Johnson',
-      title: 'Senior Real Estate Agent',
+      name: 'Vikas Patel',
+      title: 'Licensed Canadian Realtor',
       phone: '+1 (555) 123-4567',
-      email: 'sarah.johnson@dwello.com',
-      image: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?w=200&h=200&fit=crop&crop=face',
+      email: 'vikas.patel@canadianrealtor.ca',
+      image: '/realtor/vikas-patel.png',
       rating: 4.9,
-      reviews: 127
+      reviews: 127,
+      experience: '10+ Years Experience',
+      specialties: ['Residential Sales', 'Investment Properties', 'First-Time Buyers'],
+      languages: ['English', 'Hindi', 'Punjabi']
     },
     neighborhood: {
       walkScore: 85,
@@ -300,20 +303,21 @@ export default function PropertyDetails() {
           <div className="space-y-6">
             {/* Contact Agent */}
             <div className="bg-white rounded-2xl p-6 shadow-sm sticky top-24">
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Contact Agent</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-4">Contact Your Realtor</h3>
               
-              <div className="flex items-center mb-4">
+              <div className="flex items-center mb-6">
                 <Image
                   src={property.agent.image}
                   alt={property.agent.name}
-                  width={60}
-                  height={60}
-                  className="w-15 h-15 rounded-full object-cover mr-4"
+                  width={80}
+                  height={80}
+                  className="w-20 h-20 rounded-full object-cover mr-4 border-4 border-blue-100"
                 />
                 <div>
-                  <div className="font-semibold text-gray-900">{property.agent.name}</div>
-                  <div className="text-sm text-gray-600">{property.agent.title}</div>
-                  <div className="flex items-center mt-1">
+                  <div className="font-bold text-gray-900 text-lg">{property.agent.name}</div>
+                  <div className="text-sm text-blue-600 font-medium">{property.agent.title}</div>
+                  <div className="text-sm text-gray-600">{property.agent.experience}</div>
+                  <div className="flex items-center mt-2">
                     <Star className="h-4 w-4 text-yellow-400 fill-current" />
                     <span className="text-sm text-gray-600 ml-1">
                       {property.agent.rating} ({property.agent.reviews} reviews)
@@ -322,10 +326,34 @@ export default function PropertyDetails() {
                 </div>
               </div>
 
+              {/* Agent Specialties */}
+              <div className="mb-6">
+                <h4 className="text-sm font-semibold text-gray-900 mb-2">Specialties</h4>
+                <div className="flex flex-wrap gap-2">
+                  {property.agent.specialties.map((specialty, index) => (
+                    <span key={index} className="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">
+                      {specialty}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* Languages */}
+              <div className="mb-6">
+                <h4 className="text-sm font-semibold text-gray-900 mb-2">Languages</h4>
+                <div className="flex flex-wrap gap-2">
+                  {property.agent.languages.map((language, index) => (
+                    <span key={index} className="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full">
+                      {language}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
               <div className="space-y-3">
                 <button className="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors flex items-center justify-center">
                   <Phone className="h-5 w-5 mr-2" />
-                  Call Agent
+                  Call Vikas
                 </button>
                 <button className="w-full border border-blue-600 text-blue-600 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors flex items-center justify-center">
                   <MessageCircle className="h-5 w-5 mr-2" />
@@ -333,23 +361,28 @@ export default function PropertyDetails() {
                 </button>
                 <button className="w-full border border-gray-300 text-gray-700 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors flex items-center justify-center">
                   <Mail className="h-5 w-5 mr-2" />
-                  Email Agent
+                  Email Vikas
                 </button>
               </div>
 
               <div className="mt-6 pt-6 border-t border-gray-200">
-                <div className="text-sm text-gray-600 mb-2">Agent Contact Info</div>
-                <div className="text-sm text-gray-900">{property.agent.phone}</div>
-                <div className="text-sm text-gray-900">{property.agent.email}</div>
+                <div className="text-sm text-gray-600 mb-2">Direct Contact</div>
+                <div className="text-sm text-gray-900 font-medium">{property.agent.phone}</div>
+                <div className="text-sm text-gray-900 font-medium">{property.agent.email}</div>
+                
+                <div className="mt-4 p-3 bg-blue-50 rounded-lg">
+                  <div className="text-xs text-blue-800 font-medium mb-1">Quick Response Guarantee</div>
+                  <div className="text-xs text-blue-700">Vikas responds within 2 hours during business hours</div>
+                </div>
               </div>
             </div>
 
             {/* Schedule Tour */}
             <div className="bg-blue-50 rounded-2xl p-6">
               <h3 className="text-xl font-bold text-gray-900 mb-4">Schedule a Tour</h3>
-              <p className="text-gray-700 mb-4">Book a private showing to see this property in person.</p>
+              <p className="text-gray-700 mb-4">Book a private showing with Vikas to see this property in person.</p>
               <button className="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
-                Schedule Tour
+                Schedule with Vikas
               </button>
             </div>
 
