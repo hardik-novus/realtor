@@ -283,8 +283,8 @@ export default function RealtorLanding() {
             <div className="relative">
               <div className="w-80 h-96 lg:w-[500px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                 <Image
-                  src="/realtor/vikas-patel.png"
-                  alt="Vikas Patel - Professional Realtor"
+                  src="/realtor/hardik-patel.png"
+                  alt="Hardik Patel - Professional Realtor"
                   width={500}
                   height={600}
                   className="w-full h-full object-cover"
@@ -379,7 +379,7 @@ export default function RealtorLanding() {
               className="text-center lg:text-left"
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mb-6">
-                Meet Vikas Patel
+                Meet Hardik Patel
               </h2>
               <p className="text-lg text-slate-600 mb-6 leading-relaxed">
                 With over 10 years of experience in the Canadian real estate market, I&apos;ve helped 
@@ -428,8 +428,8 @@ export default function RealtorLanding() {
               <div className="relative">
                 <div className="w-80 h-96 rounded-2xl overflow-hidden shadow-2xl">
                   <Image
-                    src="/realtor/vikas-patel.png"
-                    alt="Vikas Patel - Professional Realtor"
+                    src="/realtor/hardik-patel.png"
+                    alt="Hardik Patel - Professional Realtor"
                     width={400}
                     height={500}
                     className="w-full h-full object-cover"
@@ -448,6 +448,218 @@ export default function RealtorLanding() {
               </div>
             </motion.div>
           </div>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <section className="py-20 bg-slate-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+            className="text-center mb-16"
+          >
+            <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">
+              What Our Clients Say
+            </h2>
+            <p className="text-lg text-slate-600 max-w-2xl mx-auto">
+              Don&apos;t just take our word for it. Here&apos;s what our satisfied clients have to say about their experience working with Hardik.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {/* Testimonial 1 */}
+            <motion.div
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.1 }}
+              viewport={{ once: true }}
+              className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300"
+            >
+              <div className="flex items-center mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
+                ))}
+              </div>
+              <p className="text-slate-700 mb-6 leading-relaxed">
+                &ldquo;Hardik made our first home buying experience absolutely seamless. His knowledge of the Toronto market is incredible, and he guided us through every step with patience and expertise. We found our dream home within 3 weeks!&rdquo;
+              </p>
+              <div className="flex items-center">
+                <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                  <span className="text-blue-600 font-bold text-lg">SP</span>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-slate-800">Sarah & Michael Patel</h4>
+                  <p className="text-slate-600 text-sm">First-time Home Buyers, Toronto</p>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Testimonial 2 */}
+            <motion.div
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              viewport={{ once: true }}
+              className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300"
+            >
+              <div className="flex items-center mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
+                ))}
+              </div>
+              <p className="text-slate-700 mb-6 leading-relaxed">
+                &ldquo;We were relocating from Vancouver to Calgary and had no idea about the local market. Hardik&apos;s expertise and local connections helped us find the perfect family home in the right neighborhood. Highly recommended!&rdquo;
+              </p>
+              <div className="flex items-center">
+                <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                  <span className="text-green-600 font-bold text-lg">JC</span>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-slate-800">Jennifer & David Chen</h4>
+                  <p className="text-slate-600 text-sm">Relocating Family, Calgary</p>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Testimonial 3 */}
+            <motion.div
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+              viewport={{ once: true }}
+              className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300"
+            >
+              <div className="flex items-center mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
+                ))}
+              </div>
+              <p className="text-slate-700 mb-6 leading-relaxed">
+                &ldquo;Hardik helped us sell our condo in record time and at a great price. His marketing strategy and negotiation skills are outstanding. We couldn&apos;t have asked for a better realtor!&rdquo;
+              </p>
+              <div className="flex items-center">
+                <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mr-4">
+                  <span className="text-purple-600 font-bold text-lg">RK</span>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-slate-800">Rajesh & Priya Kumar</h4>
+                  <p className="text-slate-600 text-sm">Property Sellers, Vancouver</p>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Testimonial 4 */}
+            <motion.div
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              viewport={{ once: true }}
+              className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300"
+            >
+              <div className="flex items-center mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
+                ))}
+              </div>
+              <p className="text-slate-700 mb-6 leading-relaxed">
+                &ldquo;As an investor, I needed someone who understood the market dynamics. Hardik&apos;s insights and analysis helped me make informed decisions. I&apos;ve purchased 3 investment properties with his guidance.&rdquo;
+              </p>
+              <div className="flex items-center">
+                <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mr-4">
+                  <span className="text-orange-600 font-bold text-lg">AS</span>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-slate-800">Amit Sharma</h4>
+                  <p className="text-slate-600 text-sm">Real Estate Investor, Montreal</p>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Testimonial 5 */}
+            <motion.div
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.5 }}
+              viewport={{ once: true }}
+              className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300"
+            >
+              <div className="flex items-center mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
+                ))}
+              </div>
+              <p className="text-slate-700 mb-6 leading-relaxed">
+                &ldquo;Hardik&apos;s attention to detail and client service is exceptional. He was available whenever we needed him and always had our best interests at heart. The entire process was stress-free thanks to his professionalism.&rdquo;
+              </p>
+              <div className="flex items-center">
+                <div className="w-12 h-12 bg-pink-100 rounded-full flex items-center justify-center mr-4">
+                  <span className="text-pink-600 font-bold text-lg">LW</span>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-slate-800">Lisa & James Wilson</h4>
+                  <p className="text-slate-600 text-sm">Home Buyers, Toronto</p>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Testimonial 6 */}
+            <motion.div
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.6 }}
+              viewport={{ once: true }}
+              className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300"
+            >
+              <div className="flex items-center mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
+                ))}
+              </div>
+              <p className="text-slate-700 mb-6 leading-relaxed">
+                &ldquo;We were downsizing after retirement and needed someone who understood our unique needs. Hardik found us the perfect condo with all the amenities we wanted. His patience and understanding made all the difference.&rdquo;
+              </p>
+              <div className="flex items-center">
+                <div className="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center mr-4">
+                  <span className="text-teal-600 font-bold text-lg">RB</span>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-slate-800">Robert & Mary Brown</h4>
+                  <p className="text-slate-600 text-sm">Retirees, Vancouver</p>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Stats Section */}
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.7 }}
+            viewport={{ once: true }}
+            className="mt-16 bg-white rounded-2xl p-8 shadow-lg"
+          >
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+              <div>
+                <div className="text-4xl font-bold text-blue-600 mb-2">500+</div>
+                <div className="text-slate-600">Happy Clients</div>
+              </div>
+              <div>
+                <div className="text-4xl font-bold text-blue-600 mb-2">98%</div>
+                <div className="text-slate-600">Client Satisfaction</div>
+              </div>
+              <div>
+                <div className="text-4xl font-bold text-blue-600 mb-2">10+</div>
+                <div className="text-slate-600">Years Experience</div>
+              </div>
+              <div>
+                <div className="text-4xl font-bold text-blue-600 mb-2">$2.5B+</div>
+                <div className="text-slate-600">Properties Sold</div>
+              </div>
+            </div>
+          </motion.div>
         </div>
       </section>
 

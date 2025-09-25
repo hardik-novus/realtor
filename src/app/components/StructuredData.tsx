@@ -2,13 +2,13 @@ export default function StructuredData() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    "name": "Vikas Patel",
+    "name": "Hardik Patel",
     "jobTitle": "Licensed Canadian Realtor",
     "description": "Professional real estate agent with over 10 years of experience helping families buy and sell homes across major Canadian cities including Toronto, Vancouver, Calgary, and Montreal.",
-    "url": "https://vikaspatelrealtor.ca",
-    "image": "https://vikaspatelrealtor.ca/realtor/vikas-patel.png",
+    "url": "https://hardikpatelrealtor.ca",
+        "image": "https://hardikpatelrealtor.ca/realtor/hardik-patel.png",
     "telephone": "+1-555-123-4567",
-    "email": "info@canadianrealtor.ca",
+    "email": "hardik.patel@canadianrealtor.ca",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "123 Main Street",
@@ -79,9 +79,9 @@ export default function StructuredData() {
     "award": "500+ Successful Home Sales",
     "yearsOfExperience": "10+",
     "sameAs": [
-      "https://linkedin.com/in/vikaspatelrealtor",
-      "https://instagram.com/vikaspatelrealtor", 
-      "https://facebook.com/vikaspatelrealtor"
+      "https://linkedin.com/in/hardikpatelrealtor",
+      "https://instagram.com/hardikpatelrealtor", 
+      "https://facebook.com/hardikpatelrealtor"
     ],
     "offers": {
       "@type": "Offer",

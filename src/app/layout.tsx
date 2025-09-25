@@ -13,12 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Vikas Patel - Top Canadian Realtor | Find Your Dream Home in Canada",
-  description: "Vikas Patel is a licensed Canadian realtor with 10+ years experience helping families buy and sell homes across Toronto, Vancouver, Calgary, and Montreal. Get expert guidance, exclusive listings, and trusted advice for your real estate journey.",
-  keywords: "Canadian realtor, Toronto real estate, Vancouver homes, Calgary properties, Montreal real estate, Vikas Patel realtor, home buying Canada, house selling, real estate agent, property listings, real estate consultation",
-  authors: [{ name: "Vikas Patel" }],
-  creator: "Vikas Patel - Canadian Realtor",
-  publisher: "Vikas Patel Real Estate",
+  title: "Hardik Patel - Top Canadian Realtor | Find Your Dream Home in Canada",
+  description: "Hardik Patel is a licensed Canadian realtor with 10+ years experience helping families buy and sell homes across Toronto, Vancouver, Calgary, and Montreal. Get expert guidance, exclusive listings, and trusted advice for your real estate journey.",
+  keywords: "Canadian realtor, Toronto real estate, Vancouver homes, Calgary properties, Montreal real estate, Hardik Patel realtor, home buying Canada, house selling, real estate agent, property listings, real estate consultation",
+  authors: [{ name: "Hardik Patel" }],
+  creator: "Hardik Patel - Canadian Realtor",
+  publisher: "Hardik Patel Real Estate",
   robots: "index, follow",
   icons: {
     icon: [
@@ -34,16 +34,16 @@ export const metadata: Metadata = {
     ]
   },
   openGraph: {
-    title: "Vikas Patel - Top Canadian Realtor | Find Your Dream Home in Canada",
+    title: "Hardik Patel - Top Canadian Realtor | Find Your Dream Home in Canada",
     description: "Licensed Canadian realtor with 10+ years experience. Expert guidance for buying and selling homes across major Canadian cities. Free consultation available.",
     url: "https://vikaspatelrealtor.ca",
-    siteName: "Vikas Patel Real Estate",
+    siteName: "Hardik Patel Real Estate",
     images: [
       {
-        url: "/realtor/vikas-patel.png",
+        url: "/realtor/hardik-patel.png",
         width: 500,
         height: 600,
-        alt: "Vikas Patel - Professional Canadian Realtor",
+        alt: "Hardik Patel - Professional Canadian Realtor",
       },
     ],
     locale: "en_CA",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vikas Patel - Top Canadian Realtor",
+    title: "Hardik Patel - Top Canadian Realtor",
     description: "Licensed Canadian realtor with 10+ years experience helping families find their dream homes.",
     images: ["/realtor/vikas-patel.png"],
   },

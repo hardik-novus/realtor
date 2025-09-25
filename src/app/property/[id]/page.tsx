@@ -67,11 +67,11 @@ export default function PropertyDetails() {
       'https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&h=600&fit=crop'
     ],
     agent: {
-      name: 'Vikas Patel',
+      name: 'Hardik Patel',
       title: 'Licensed Canadian Realtor',
       phone: '+1 (555) 123-4567',
-      email: 'vikas.patel@canadianrealtor.ca',
-      image: '/realtor/vikas-patel.png',
+      email: 'hardik.patel@canadianrealtor.ca',
+      image: '/realtor/hardik-patel.png',
       rating: 4.9,
       reviews: 127,
       experience: '10+ Years Experience',
@@ -353,7 +353,7 @@ export default function PropertyDetails() {
               <div className="space-y-3">
                 <button className="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors flex items-center justify-center">
                   <Phone className="h-5 w-5 mr-2" />
-                  Call Vikas
+                  Call Hardik
                 </button>
                 <button className="w-full border border-blue-600 text-blue-600 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors flex items-center justify-center">
                   <MessageCircle className="h-5 w-5 mr-2" />
@@ -361,7 +361,7 @@ export default function PropertyDetails() {
                 </button>
                 <button className="w-full border border-gray-300 text-gray-700 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors flex items-center justify-center">
                   <Mail className="h-5 w-5 mr-2" />
-                  Email Vikas
+                  Email Hardik
                 </button>
               </div>
 
@@ -372,7 +372,7 @@ export default function PropertyDetails() {
                 
                 <div className="mt-4 p-3 bg-blue-50 rounded-lg">
                   <div className="text-xs text-blue-800 font-medium mb-1">Quick Response Guarantee</div>
-                  <div className="text-xs text-blue-700">Vikas responds within 2 hours during business hours</div>
+                  <div className="text-xs text-blue-700">Hardik responds within 2 hours during business hours</div>
                 </div>
               </div>
             </div>
@@ -380,9 +380,9 @@ export default function PropertyDetails() {
             {/* Schedule Tour */}
             <div className="bg-blue-50 rounded-2xl p-6">
               <h3 className="text-xl font-bold text-gray-900 mb-4">Schedule a Tour</h3>
-              <p className="text-gray-700 mb-4">Book a private showing with Vikas to see this property in person.</p>
+              <p className="text-gray-700 mb-4">Book a private showing with Hardik to see this property in person.</p>
               <button className="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
-                Schedule with Vikas
+                Schedule with Hardik
               </button>
             </div>
 
